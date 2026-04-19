@@ -1,7 +1,3 @@
-Here’s a **professional, GitHub-ready `README.md`** you can directly copy-paste into your repository 👇
-
----
-
 # 🌍 Climate Trend Analyzer
 
 A complete **Data Science project** that analyzes historical climate data to identify **trends, seasonal patterns, anomalies, and future predictions** using Python and modern visualization techniques.
